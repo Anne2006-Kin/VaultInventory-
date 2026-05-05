@@ -27,66 +27,98 @@ if(isset($_POST['login'])){
 <!DOCTYPE html>
 <html>
 <head>
-    <title>VaultInventory Login</title>
+<title>Login</title>
 
-    <style>
-        body {
-            font-family: Arial;
-            background: linear-gradient(120deg, #1f1c2c, #928dab);
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(120deg, #1f1c2c, #928dab);
+    height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
 
-        .login-box {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            width: 300px;
-            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
-        }
+.box{
+    width:320px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.3);
+}
 
-        .login-box h2 {
-            text-align: center;
-            margin-bottom: 20px;
-        }
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
 
-        input {
-            width: 100%;
-            padding: 10px;
-            margin: 10px 0;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
 
-        button {
-            width: 100%;
-            padding: 10px;
-            background: #4CAF50;
-            border: none;
-            color: white;
-            font-weight: bold;
-            border-radius: 5px;
-            cursor: pointer;
-        }
+button{
+    width:100%;
+    padding:10px;
+    background:#27ae60;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
 
-        button:hover {
-            background: #45a049;
-        }
-    </style>
+button:hover{
+    background:#219150;
+}
+
+.register-btn{
+    width:100%;
+    padding:10px;
+    background:#3498db;
+    border:none;
+    color:white;
+    font-weight:bold;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.register-btn:hover{
+    background:#2d86c3;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+    font-size:13px;
+}
+</style>
 </head>
 
 <body>
 
-<div class="login-box">
+<div class="box">
     <h2>VaultInventory Login</h2>
 
     <form method="POST">
         <input type="text" name="username" placeholder="Username" required>
         <input type="password" name="password" placeholder="Password" required>
+
         <button name="login">Login</button>
     </form>
+
+    <!-- REGISTER BUTTON -->
+    <a href="register.php">
+        <button type="button" class="register-btn">
+            Create Account
+        </button>
+    </a>
+
+    <p>Don't have an account? Click Create Account</p>
 </div>
 
 </body>

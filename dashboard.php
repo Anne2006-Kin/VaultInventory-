@@ -127,8 +127,8 @@ $result = $conn->query($query);
 <td><?= $row['quantity'] ?></td>
 <td><?= $row['price'] ?></td>
 <td>
-    <a class="btn edit" href="../products/edit.php?id=<?= $row['id'] ?>">Edit</a>
-    <a class="btn delete" href="../products/delete.php?id=<?= $row['id'] ?>"
+    <a class="btn edit" href="editproduct.php?id=<?= $row['id'] ?>">Edit</a>
+    <a class="btn delete" href="deleteproduct.php?id=<?= $row['id'] ?>"
     onclick="return confirm('Are you sure?')">Delete</a>
 </td>
 </tr>
